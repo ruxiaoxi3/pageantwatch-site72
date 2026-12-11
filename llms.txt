@@ -1,0 +1,12 @@
+# 每日大赛
+
+> 每日大赛网是独立于赛事官方渠道的资讯与社区平台，整理公开赛事信息，标注来源与核实状态。
+
+官网：https://www.pageantwatch.cloud/
+
+## 页面
+
+- [每日大赛 - 第三方赛事资讯与社区平台](https://about.pageantwatch.cloud/): 每日大赛网是独立于赛事官方渠道的资讯与社区平台，整理公开赛事信息，标注来源与核实状态。
+- [关于我们：每日大赛：第三方视角的赛事资讯与社区](https://about.pageantwatch.cloud/about/): 每日大赛网是独立于赛事官方渠道的资讯与社区平台，以第三方视角整理公开赛事信息，标注来源与核实状态。
+- [常见问题：每日大赛：第三方视角的赛事资讯与社区](https://about.pageantwatch.cloud/faq/): 每日大赛常见问题：每日大赛网会发布赛程、结果或报名入口吗？每日大赛网和赛事官方是什么关系？每日大赛网的信息来源是什么？如何核实？如何向每日大赛网投稿经验？
+- [联系我们：每日大赛：第三方视角的赛事资讯与社区](https://about.pageantwatch.cloud/contact/): 联系每日大赛网：经验投稿 tips@pageantwatch.cloud，信息纠错 fix@pageantwatch.
